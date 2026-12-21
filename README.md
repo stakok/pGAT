@@ -10,8 +10,7 @@ Companion Proceedings of the Web Conference 2020 · Taipei, Taiwan · Pages 669�
 School of Computing, National University of Singapore  
 <sup>∗</sup> Equal contribution
 
-[Paper (PDF)](https://www.comp.nus.edu.sg/~skok/papers/vardhanetal20.pdf) |
-[ACM Digital Library](https://doi.org/10.1145/3366424.3391265) 
+[Paper (PDF)](https://www.comp.nus.edu.sg/~skok/papers/vardhanetal20.pdf) 
 
 ## Overview
 
