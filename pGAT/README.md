@@ -11,8 +11,7 @@ School of Computing, National University of Singapore
 <sup>∗</sup> Equal contribution
 
 [Paper (PDF)](https://www.comp.nus.edu.sg/~skok/papers/vardhanetal20.pdf) |
-[ACM Digital Library](https://doi.org/10.1145/3366424.3391265) |
-[Usage and citation](https://github.com/stakok/pGAT/blob/master/pGAT/README.md#usage)
+[ACM Digital Library](https://doi.org/10.1145/3366424.3391265) 
 
 ## Overview
 
